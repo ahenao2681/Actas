@@ -1,0 +1,6 @@
+{
+  "name": "Unificación de actas",
+  "description": "Plataforma documental para empleados de la Alcaldía de Medellín y JAC orientada a unificar actas en PDF con planillas de asistencia, registro fotográfico y firma certificada sin alterar la información original.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

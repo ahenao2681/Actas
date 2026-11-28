@@ -1,0 +1,160 @@
+import { CatalogItem } from '../types';
+
+export const CATALOG_ITEMS: CatalogItem[] = [
+  {
+    id: 'jac-act-01',
+    code: 'MED-JAC-01',
+    title: 'Acta de Asamblea General Ordinaria JAC',
+    category: 'Actas JAC',
+    normative: 'Ley 2166 de 2021 · Art. 28',
+    pageFormat: 'Carta (215.9 × 279.4 mm)',
+    scope: '16 Comunas y 5 Corregimientos',
+    integrityRule: 'Conservación íntegra de texto original sin re-renderizado',
+    acceptedAttachments: 'Planilla de quórum PDF/JPG + Registro fotográfico (2 por hoja)',
+    summary:
+      'Formato institucional para sesiones ordinarias de Juntas de Acción Comunal con verificación de quórum reglamentario y cierre certificado por Secretaría.',
+    imageUrl: '/src/assets/images/catalog_acta_asamblea_1795278346577.jpg',
+    imageAlt:
+      'Carpeta institucional de acta de asamblea general JAC sobre mesa de trabajo grafito con separador amarillo',
+    updatedAt: '2026-10-14',
+    recommendedPreset: {
+      comuna: 'Comuna 13 - San Javier',
+      role: 'Secretario(a) JAC',
+      signatureMode: 'certification-page',
+    },
+  },
+  {
+    id: 'jac-pla-02',
+    code: 'MED-PLA-02',
+    title: 'Planilla Oficial de Asistencia y Quórum Comunal',
+    category: 'Planillas',
+    normative: 'Decreto 1501 de 2023 · Alcaldía de Medellín',
+    pageFormat: 'Carta Horizontal / Vertical',
+    scope: 'Registro de dignatarios y afiliados',
+    integrityRule: 'Anexo directo de folios escaneados con encabezado de custodia',
+    acceptedAttachments: 'Escaneo en PDF multipágina o imagen JPG/PNG a 300 dpi',
+    summary:
+      'Estructura tabular para consolidar nombres, cédulas, roles y firmas manuscritas de asistentes sin alterar la legibilidad de las rúbricas originales.',
+    imageUrl: '/src/assets/images/catalog_planilla_asistencia_1795278346332.jpg',
+    imageAlt:
+      'Planilla tabular de asistencia sobre papel cálido junto a estilógrafo técnico negro y lupa de inspección',
+    updatedAt: '2026-09-28',
+    recommendedPreset: {
+      comuna: 'Comuna 4 - Aranjuez',
+      role: 'Profesional Alcaldía de Medellín',
+      signatureMode: 'certification-page',
+    },
+  },
+  {
+    id: 'jac-fot-03',
+    code: 'MED-FOT-03',
+    title: 'Anexo Fotográfico de Ejecución y Convocatoria',
+    category: 'Evidencia fotográfica',
+    normative: 'Directiva Documental Secretaría de Participación',
+    pageFormat: 'Carta Vertical (Retícula 2 fotografías)',
+    scope: 'Intervenciones barriales y asambleas',
+    integrityRule: 'Proporción original preservada con pie técnico y fecha',
+    acceptedAttachments: 'Fotografías JPG o PNG con georreferencia o comuna asignada',
+    summary:
+      'Plantilla de maquetación automática que organiza dos evidencias fotográficas por folio con marcos de 1 px, ubicación y descripción verificable.',
+    imageUrl: '/src/assets/images/catalog_evidencia_obra_1795278346750.jpg',
+    imageAlt:
+      'Asamblea comunitaria y verificación de obra pública frente a centro cívico de ladrillo en Medellín',
+    updatedAt: '2026-11-02',
+    recommendedPreset: {
+      comuna: 'Comuna 8 - Villa Hermosa',
+      role: 'Coordinador Territorial',
+      signatureMode: 'certification-page',
+    },
+  },
+  {
+    id: 'jac-emp-04',
+    code: 'MED-EMP-04',
+    title: 'Acta de Empalme y Entrega de Dignatarios',
+    category: 'Empalme y Veeduría',
+    normative: 'Resolución 092 · Inspección, Vigilancia y Control',
+    pageFormat: 'Carta (215.9 × 279.4 mm)',
+    scope: 'Cambio de junta directiva y tesorería',
+    integrityRule: 'Sello criptográfico SHA-256 del documento base en hoja final',
+    acceptedAttachments: 'Inventarios PDF + Planilla de asistentes + Evidencia de entrega',
+    summary:
+      'Expediente unificado para certificar la transición administrativa entre directivas salientes y entrantes bajo supervisión municipal.',
+    imageUrl: '/src/assets/images/catalog_acta_empalme_1795278346127.jpg',
+    imageAlt:
+      'Carpetas archivísticas de empalme alternadas en papel cálido y grafito con pestañas amarillas numeradas',
+    updatedAt: '2026-10-30',
+    recommendedPreset: {
+      comuna: 'Comuna 10 - La Candelaria',
+      role: 'Profesional Alcaldía de Medellín',
+      signatureMode: 'certification-page',
+    },
+  },
+  {
+    id: 'jac-act-05',
+    code: 'MED-JAC-05',
+    title: 'Acta de Junta Directiva y Comités de Trabajo',
+    category: 'Actas JAC',
+    normative: 'Estatutos Tipo JAC · Distrito de Medellín',
+    pageFormat: 'Carta (215.9 × 279.4 mm)',
+    scope: 'Comités de obras, convivencia y deporte',
+    integrityRule: 'Foliado continuo automático desde página posterior al acta',
+    acceptedAttachments: 'Lista de asistencia de comité + Soportes gráficos',
+    summary:
+      'Modelo ágil para reuniones mensuales de junta directiva que exige trazabilidad de compromisos y firma electrónica de secretaría y presidencia.',
+    imageUrl: '/src/assets/images/catalog_acta_asamblea_1795278346577.jpg',
+    imageAlt:
+      'Documento oficial de junta directiva con rejilla de control y sujetapapeles metálico negro',
+    updatedAt: '2026-09-19',
+    recommendedPreset: {
+      comuna: 'Comuna 16 - Belén',
+      role: 'Presidente JAC',
+      signatureMode: 'stamp-last-page',
+    },
+  },
+  {
+    id: 'jac-vee-06',
+    code: 'MED-VEE-06',
+    title: 'Informe de Veeduría Ciudadana a Obra Comunal',
+    category: 'Empalme y Veeduría',
+    normative: 'Ley 850 de 2003 · Control Social Medellín',
+    pageFormat: 'Carta (215.9 × 279.4 mm)',
+    scope: 'Presupuesto Participativo y PP',
+    integrityRule: 'Preservación exacta del acta de visita y anexos fotográficos fechados',
+    acceptedAttachments: 'Planilla de veedores + Hasta 12 fotografías de avance',
+    summary:
+      'Formato estandarizado para consolidar hallazgos de veeduría comunitaria en proyectos de Presupuesto Participativo sin alterar las actas de campo.',
+    imageUrl: '/src/assets/images/catalog_evidencia_obra_1795278346750.jpg',
+    imageAlt:
+      'Reunión de control social y veeduría comunitaria en espacio público de Medellín',
+    updatedAt: '2026-11-05',
+    recommendedPreset: {
+      comuna: 'Comuna 1 - Popular',
+      role: 'Coordinador Territorial',
+      signatureMode: 'certification-page',
+    },
+  },
+];
+
+export const MEDELLIN_COMUNAS: string[] = [
+  'Comuna 1 - Popular',
+  'Comuna 2 - Santa Cruz',
+  'Comuna 3 - Manrique',
+  'Comuna 4 - Aranjuez',
+  'Comuna 5 - Castilla',
+  'Comuna 6 - Doce de Octubre',
+  'Comuna 7 - Robledo',
+  'Comuna 8 - Villa Hermosa',
+  'Comuna 9 - Buenos Aires',
+  'Comuna 10 - La Candelaria',
+  'Comuna 11 - Laureles-Estadio',
+  'Comuna 12 - La América',
+  'Comuna 13 - San Javier',
+  'Comuna 14 - El Poblado',
+  'Comuna 15 - Guayabal',
+  'Comuna 16 - Belén',
+  'Corregimiento San Sebastián de Palmitas',
+  'Corregimiento San Cristóbal',
+  'Corregimiento Altavista',
+  'Corregimiento San Antonio de Prado',
+  'Corregimiento Santa Elena',
+];
